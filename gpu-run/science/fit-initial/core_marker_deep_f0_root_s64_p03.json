@@ -1,0 +1,40 @@
+{
+  "candidate": "deep",
+  "panel": "grass",
+  "max_observed": null,
+  "edge": "MRCA(Anan_como,Apos_shen,Arun_dona,Boni_ampl,Brac_dist,Broc_redu,Cype_papy,Cype_sero,Dant_cali,Dios_dume,Ecde_mono,Elae_guin,Erag_tef,Eria_aris,Erio_trun,Flag_indi,Guad_angu,Guad_oblo,Hako_macr,Join_asce,Junc_infl,Junc_poly,Junc_sp,Leer_perr,Lepi_gibs,Mapa_palu,Musa_acum,Nymp_colo,Orop_thom,Oryz_sati,Papa_somn,Phar_lati,Phyl_edul,Puel_cili,Puni_gran,Sacc_hybr,Sart_ango,Schi_barb,Seta_ital,Sorg_bico,Spha_mala,Stip_unip,Stre_angu,Stre_spic,Thin_elon,Typh_angu,Typh_lati,Typh_orie,Zost_mari)",
+  "rate_regime": "core",
+  "seed": 731,
+  "fold": 0,
+  "states": 64,
+  "detected_tip_probabilities": {
+    "Puel_cili": 0.5843373493975904,
+    "Guad_oblo": 0.5180722891566265,
+    "Phar_lati": 0.9819277108433735,
+    "Stre_angu": 0.9939759036144579
+  },
+  "train_families": 13012,
+  "heldout_families": 3253,
+  "fitted_rates": [
+    [
+      0.0027340320356829813,
+      0.015334619749176895
+    ],
+    [
+      0.0036571885230843623,
+      0.012318532213767355
+    ]
+  ],
+  "root_mean": 20.012739082102204,
+  "root_fitted": true,
+  "root_geometric_p": 0.039125527924165245,
+  "start_retention": null,
+  "retention": 0.02623572319550084,
+  "training_log_likelihood": -736025.7556865868,
+  "heldout_log_likelihood": -185769.67392625372,
+  "excluded_probability": 0.09074663718294759,
+  "function_evaluations": 238,
+  "optimizer_iterations": 21,
+  "reference_max_abs_error": 0.0,
+  "wall_s": 135.954732625
+}

@@ -1,0 +1,75 @@
+{
+  "mode": "quick",
+  "status": "PASS",
+  "checks": [
+    {
+      "metric": "root_quick_refits",
+      "status": "PASS",
+      "actual": 2,
+      "expected": 2,
+      "atol": 0.0,
+      "rtol": 0.0
+    },
+    {
+      "metric": "root_quick_heldout_families",
+      "status": "PASS",
+      "actual": 3253,
+      "expected": 3253,
+      "atol": 0.0,
+      "rtol": 0.0
+    },
+    {
+      "metric": "root_quick_rho_minus_core_nats",
+      "status": "PASS",
+      "actual": 5.430515812709928,
+      "expected": 5.430516138294479,
+      "atol": 0.05,
+      "rtol": 0.0
+    },
+    {
+      "metric": "pairs_grid_scores",
+      "status": "PASS",
+      "actual": 819,
+      "expected": 819,
+      "atol": 0.0,
+      "rtol": 0.0
+    },
+    {
+      "metric": "pairs_fp64_parity",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "atol": 0.0,
+      "rtol": 0.0
+    },
+    {
+      "metric": "conditional3_grid_scores",
+      "status": "PASS",
+      "actual": 2106,
+      "expected": 2106,
+      "atol": 0.0,
+      "rtol": 0.0
+    },
+    {
+      "metric": "conditional3_fp64_parity",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "atol": 0.0,
+      "rtol": 0.0
+    },
+    {
+      "metric": "R22 physical-chromosome holdout",
+      "status": "PASS",
+      "brier_atol": 1e-14,
+      "actual": 4843,
+      "expected": 4843
+    }
+  ],
+  "manifest_sha256": "df33b0a2af1e2bff442af12cdc6bcffccfa764b48d30e40e397020da62d6f881",
+  "requested_compute_device": "cpu",
+  "returncode": 0,
+  "source_commit": "3a272de6b6fc23383d9826aeba308d98a44d88b9",
+  "compute_device": "cpu",
+  "elapsed_seconds": 36.311
+}

@@ -1,0 +1,846 @@
+{
+  "pillars_with_spicata_loci": 4843,
+  "profiles": {
+    "permissive": {
+      "alignment": {
+        "passing_queries": 6713,
+        "ambiguous_queries": 264,
+        "unique_queries": 6449
+      },
+      "distinct_detected_genome_loci": 5886,
+      "strata": {
+        "0": {
+          "1": {
+            "pillars": 3521,
+            "copies": 3521,
+            "recovered": 1214,
+            "recovery_probability": 0.3447884123828458,
+            "observed_copies_by_pillar": [
+              2307,
+              1214
+            ],
+            "expected_by_independent_thinning": null,
+            "representative_chromosome_resample": {
+              "blocks": 11,
+              "interval": [
+                0.3277963028820351,
+                0.36657432139657814
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.34921178889650445,
+              "sspChr02": 0.3373763166294287,
+              "sspChr03": 0.34674922600619196,
+              "sspChr04": 0.3480314960629921,
+              "sspChr05": 0.3425364077669903,
+              "sspChr06": 0.34561783834004334,
+              "sspChr07": 0.34564728557661417,
+              "sspChr08": 0.3427796201386795,
+              "sspChr09": 0.3417797888386124,
+              "sspChr10": 0.34748010610079577,
+              "sspChr11": 0.3459285295840656
+            }
+          },
+          "2": {
+            "pillars": 1322,
+            "copies": 2644,
+            "recovered": 767,
+            "recovery_probability": 0.2900907715582451,
+            "observed_copies_by_pillar": [
+              766,
+              345,
+              211
+            ],
+            "expected_by_independent_thinning": [
+              666.2498108925871,
+              544.500378214826,
+              111.24981089258699
+            ],
+            "representative_chromosome_resample": {
+              "blocks": 6,
+              "interval": [
+                0.2639206712433257,
+                0.3128415300546448
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.2902097902097902,
+              "sspChr02": 0.27502750275027504,
+              "sspChr03": 0.29811507936507936,
+              "sspChr04": 0.28474729241877256,
+              "sspChr05": 0.2900990099009901,
+              "sspChr06": 0.2814814814814815,
+              "sspChr07": 0.30058651026392963,
+              "sspChr08": 0.2901668129938543,
+              "sspChr09": 0.2926208651399491,
+              "sspChr10": 0.2912900575184881,
+              "sspChr11": 0.29421352893235536
+            }
+          }
+        },
+        "0.978": {
+          "1": {
+            "pillars": 2717,
+            "copies": 2717,
+            "recovered": 938,
+            "recovery_probability": 0.3452337136547663,
+            "observed_copies_by_pillar": [
+              1779,
+              938
+            ],
+            "expected_by_independent_thinning": null,
+            "representative_chromosome_resample": {
+              "blocks": 11,
+              "interval": [
+                0.32665145071654256,
+                0.3690254107862787
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.3509009009009009,
+              "sspChr02": 0.33761924512650354,
+              "sspChr03": 0.3489208633093525,
+              "sspChr04": 0.3490566037735849,
+              "sspChr05": 0.3442751074638531,
+              "sspChr06": 0.3458767013610889,
+              "sspChr07": 0.3423348566680515,
+              "sspChr08": 0.3429126213592233,
+              "sspChr09": 0.3424550430023456,
+              "sspChr10": 0.3478095238095238,
+              "sspChr11": 0.34613935969868176
+            }
+          },
+          "2": {
+            "pillars": 917,
+            "copies": 1834,
+            "recovered": 544,
+            "recovery_probability": 0.2966194111232279,
+            "observed_copies_by_pillar": [
+              522,
+              246,
+              149
+            ],
+            "expected_by_independent_thinning": [
+              453.68047982551803,
+              382.63904034896404,
+              80.68047982551799
+            ],
+            "representative_chromosome_resample": {
+              "blocks": 6,
+              "interval": [
+                0.2806952662721893,
+                0.3143044619422572
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.29924242424242425,
+              "sspChr02": 0.2868462757527734,
+              "sspChr03": 0.3024425287356322,
+              "sspChr04": 0.2925392670157068,
+              "sspChr05": 0.2992481203007519,
+              "sspChr06": 0.2910547396528705,
+              "sspChr07": 0.29959239130434784,
+              "sspChr08": 0.29734848484848486,
+              "sspChr09": 0.3,
+              "sspChr10": 0.29740871613663133,
+              "sspChr11": 0.29617117117117114
+            }
+          }
+        }
+      },
+      "correlated_detection": {
+        "p": 0.2900907715582451,
+        "correlation": 0.36639162468334513,
+        "leave_one_chromosome_out": {
+          "sspChr01": {
+            "training_pairs": 1001,
+            "heldout_pairs": 321,
+            "p": 0.2902097902097902,
+            "correlation": 0.386500258599493,
+            "heldout_correlated_log_score_gain": 13.028172226828872
+          },
+          "sspChr02": {
+            "training_pairs": 909,
+            "heldout_pairs": 413,
+            "p": 0.275027502750275,
+            "correlation": 0.33790591805766323,
+            "heldout_correlated_log_score_gain": 35.676361114536746
+          },
+          "sspChr03": {
+            "training_pairs": 1008,
+            "heldout_pairs": 314,
+            "p": 0.29811507936507936,
+            "correlation": 0.3623066385235444,
+            "heldout_correlated_log_score_gain": 21.189323802476792
+          },
+          "sspChr04": {
+            "training_pairs": 1108,
+            "heldout_pairs": 214,
+            "p": 0.28474729241877256,
+            "correlation": 0.35523104380908577,
+            "heldout_correlated_log_score_gain": 18.191400816566812
+          },
+          "sspChr05": {
+            "training_pairs": 1010,
+            "heldout_pairs": 312,
+            "p": 0.29009900990099013,
+            "correlation": 0.3846183138884524,
+            "heldout_correlated_log_score_gain": 13.139930445497725
+          },
+          "sspChr06": {
+            "training_pairs": 1080,
+            "heldout_pairs": 242,
+            "p": 0.2814814814814815,
+            "correlation": 0.3636394465545306,
+            "heldout_correlated_log_score_gain": 17.100906773476964
+          },
+          "sspChr07": {
+            "training_pairs": 1023,
+            "heldout_pairs": 299,
+            "p": 0.3005865102639296,
+            "correlation": 0.35137290995551473,
+            "heldout_correlated_log_score_gain": 23.843098935428998
+          },
+          "sspChr08": {
+            "training_pairs": 1139,
+            "heldout_pairs": 183,
+            "p": 0.2901668129938543,
+            "correlation": 0.38405762525062287,
+            "heldout_correlated_log_score_gain": 4.297607393813365
+          },
+          "sspChr09": {
+            "training_pairs": 1179,
+            "heldout_pairs": 143,
+            "p": 0.2926208651399491,
+            "correlation": 0.37306850172036293,
+            "heldout_correlated_log_score_gain": 6.202917597992666
+          },
+          "sspChr10": {
+            "training_pairs": 1217,
+            "heldout_pairs": 105,
+            "p": 0.2912900575184881,
+            "correlation": 0.36514298562989306,
+            "heldout_correlated_log_score_gain": 7.167722162604747
+          },
+          "sspChr11": {
+            "training_pairs": 1227,
+            "heldout_pairs": 95,
+            "p": 0.2942135289323553,
+            "correlation": 0.36025474528670054,
+            "heldout_correlated_log_score_gain": 8.424496779433184
+          }
+        },
+        "leaveout_gains_positive": 11
+      },
+      "genome_input_controls": {
+        "rice": {
+          "alignment": {
+            "passing_queries": 8360,
+            "ambiguous_queries": 475,
+            "unique_queries": 7885
+          },
+          "strata": {
+            "1": {
+              "pillars": 3752,
+              "copies": 3752,
+              "recovered": 1469,
+              "fraction": 0.39152452025586354
+            },
+            "2": {
+              "pillars": 1091,
+              "copies": 2182,
+              "recovered": 939,
+              "fraction": 0.4303391384051329
+            }
+          }
+        },
+        "pharus": {
+          "alignment": {
+            "passing_queries": 7346,
+            "ambiguous_queries": 323,
+            "unique_queries": 7023
+          },
+          "strata": {
+            "1": {
+              "pillars": 3609,
+              "copies": 3609,
+              "recovered": 1383,
+              "fraction": 0.38320864505403157
+            },
+            "2": {
+              "pillars": 1234,
+              "copies": 2468,
+              "recovered": 1065,
+              "fraction": 0.4315235008103728
+            }
+          }
+        }
+      }
+    },
+    "primary": {
+      "alignment": {
+        "passing_queries": 5348,
+        "ambiguous_queries": 205,
+        "unique_queries": 5143
+      },
+      "distinct_detected_genome_loci": 4869,
+      "strata": {
+        "0": {
+          "1": {
+            "pillars": 3521,
+            "copies": 3521,
+            "recovered": 1039,
+            "recovery_probability": 0.29508662311843226,
+            "observed_copies_by_pillar": [
+              2482,
+              1039
+            ],
+            "expected_by_independent_thinning": null,
+            "representative_chromosome_resample": {
+              "blocks": 11,
+              "interval": [
+                0.28039468988909966,
+                0.3127163452475633
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.2981494174091844,
+              "sspChr02": 0.2888605170762847,
+              "sspChr03": 0.2954936360509116,
+              "sspChr04": 0.29763779527559053,
+              "sspChr05": 0.2912621359223301,
+              "sspChr06": 0.29544750696810157,
+              "sspChr07": 0.2968197879858657,
+              "sspChr08": 0.29424178474525176,
+              "sspChr09": 0.2944193061840121,
+              "sspChr10": 0.29708222811671087,
+              "sspChr11": 0.29671939074399534
+            }
+          },
+          "2": {
+            "pillars": 1322,
+            "copies": 2644,
+            "recovered": 601,
+            "recovery_probability": 0.2273071104387292,
+            "observed_copies_by_pillar": [
+              857,
+              329,
+              136
+            ],
+            "expected_by_independent_thinning": [
+              789.3057866868381,
+              464.38842662632374,
+              68.30578668683812
+            ],
+            "representative_chromosome_resample": {
+              "blocks": 6,
+              "interval": [
+                0.20462046204620463,
+                0.24586776859504134
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.22627372627372627,
+              "sspChr02": 0.2156215621562156,
+              "sspChr03": 0.23511904761904762,
+              "sspChr04": 0.22563176895306858,
+              "sspChr05": 0.22574257425742575,
+              "sspChr06": 0.2175925925925926,
+              "sspChr07": 0.2404692082111437,
+              "sspChr08": 0.22695346795434593,
+              "sspChr09": 0.229431721798134,
+              "sspChr10": 0.22596548890714874,
+              "sspChr11": 0.23023634881825591
+            }
+          }
+        },
+        "0.978": {
+          "1": {
+            "pillars": 2717,
+            "copies": 2717,
+            "recovered": 804,
+            "recovery_probability": 0.2959146117040854,
+            "observed_copies_by_pillar": [
+              1913,
+              804
+            ],
+            "expected_by_independent_thinning": null,
+            "representative_chromosome_resample": {
+              "blocks": 11,
+              "interval": [
+                0.28218552898140625,
+                0.3137672162180248
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.29864864864864865,
+              "sspChr02": 0.28950642886768974,
+              "sspChr03": 0.29856115107913667,
+              "sspChr04": 0.29860541427399506,
+              "sspChr05": 0.29386479093395856,
+              "sspChr06": 0.29583666933546837,
+              "sspChr07": 0.29497299542999583,
+              "sspChr08": 0.29398058252427184,
+              "sspChr09": 0.29632525410476934,
+              "sspChr10": 0.29828571428571427,
+              "sspChr11": 0.2967984934086629
+            }
+          },
+          "2": {
+            "pillars": 917,
+            "copies": 1834,
+            "recovered": 422,
+            "recovery_probability": 0.2300981461286805,
+            "observed_copies_by_pillar": [
+              590,
+              232,
+              95
+            ],
+            "expected_by_independent_thinning": [
+              543.5507088331516,
+              324.8985823336968,
+              48.55070883315159
+            ],
+            "representative_chromosome_resample": {
+              "blocks": 6,
+              "interval": [
+                0.21666072041937912,
+                0.24446085672082718
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.22954545454545455,
+              "sspChr02": 0.22583201267828842,
+              "sspChr03": 0.23706896551724138,
+              "sspChr04": 0.23167539267015708,
+              "sspChr05": 0.22857142857142856,
+              "sspChr06": 0.22296395193591456,
+              "sspChr07": 0.23777173913043478,
+              "sspChr08": 0.22853535353535354,
+              "sspChr09": 0.2315151515151515,
+              "sspChr10": 0.22850412249705537,
+              "sspChr11": 0.22916666666666666
+            }
+          }
+        }
+      },
+      "correlated_detection": {
+        "p": 0.2273071104387292,
+        "correlation": 0.29154134526971287,
+        "leave_one_chromosome_out": {
+          "sspChr01": {
+            "training_pairs": 1001,
+            "heldout_pairs": 321,
+            "p": 0.22627372627372627,
+            "correlation": 0.31811308869782823,
+            "heldout_correlated_log_score_gain": 4.8553355634056174
+          },
+          "sspChr02": {
+            "training_pairs": 909,
+            "heldout_pairs": 413,
+            "p": 0.2156215621562156,
+            "correlation": 0.271488679623322,
+            "heldout_correlated_log_score_gain": 20.887681987350447
+          },
+          "sspChr03": {
+            "training_pairs": 1008,
+            "heldout_pairs": 314,
+            "p": 0.23511904761904762,
+            "correlation": 0.2773481751465301,
+            "heldout_correlated_log_score_gain": 15.281637537438712
+          },
+          "sspChr04": {
+            "training_pairs": 1108,
+            "heldout_pairs": 214,
+            "p": 0.22563176895306858,
+            "correlation": 0.281995337995338,
+            "heldout_correlated_log_score_gain": 10.924939355074542
+          },
+          "sspChr05": {
+            "training_pairs": 1010,
+            "heldout_pairs": 312,
+            "p": 0.22574257425742572,
+            "correlation": 0.3145667878135236,
+            "heldout_correlated_log_score_gain": 5.562179626259592
+          },
+          "sspChr06": {
+            "training_pairs": 1080,
+            "heldout_pairs": 242,
+            "p": 0.2175925925925926,
+            "correlation": 0.29296235679214405,
+            "heldout_correlated_log_score_gain": 9.50658665752053
+          },
+          "sspChr07": {
+            "training_pairs": 1023,
+            "heldout_pairs": 299,
+            "p": 0.2404692082111437,
+            "correlation": 0.28282638038735597,
+            "heldout_correlated_log_score_gain": 13.393637968067566
+          },
+          "sspChr08": {
+            "training_pairs": 1139,
+            "heldout_pairs": 183,
+            "p": 0.2269534679543459,
+            "correlation": 0.3069196440830063,
+            "heldout_correlated_log_score_gain": 2.3076811225220695
+          },
+          "sspChr09": {
+            "training_pairs": 1179,
+            "heldout_pairs": 143,
+            "p": 0.229431721798134,
+            "correlation": 0.29715553557131913,
+            "heldout_correlated_log_score_gain": 3.6655782306130504
+          },
+          "sspChr10": {
+            "training_pairs": 1217,
+            "heldout_pairs": 105,
+            "p": 0.22596548890714874,
+            "correlation": 0.27651804670912955,
+            "heldout_correlated_log_score_gain": 8.555196159884474
+          },
+          "sspChr11": {
+            "training_pairs": 1227,
+            "heldout_pairs": 95,
+            "p": 0.23023634881825591,
+            "correlation": 0.2849201478517922,
+            "heldout_correlated_log_score_gain": 5.5471204022158105
+          }
+        },
+        "leaveout_gains_positive": 11
+      },
+      "rice_alignment": {
+        "passing_queries": 6965,
+        "ambiguous_queries": 431,
+        "unique_queries": 6534
+      },
+      "family_bridge": {
+        "uniquely_bridged_families": 1547,
+        "families_with_multiple_pillars_removed": 63,
+        "bridged_families_by_spicata_pillar_copies": {
+          "1": 1074,
+          "2": 473
+        }
+      },
+      "genome_input_controls": {
+        "rice": {
+          "alignment": {
+            "passing_queries": 6965,
+            "ambiguous_queries": 431,
+            "unique_queries": 6534
+          },
+          "strata": {
+            "1": {
+              "pillars": 3752,
+              "copies": 3752,
+              "recovered": 1249,
+              "fraction": 0.3328891257995736
+            },
+            "2": {
+              "pillars": 1091,
+              "copies": 2182,
+              "recovered": 745,
+              "fraction": 0.34142988084326303
+            }
+          }
+        },
+        "pharus": {
+          "alignment": {
+            "passing_queries": 6253,
+            "ambiguous_queries": 292,
+            "unique_queries": 5961
+          },
+          "strata": {
+            "1": {
+              "pillars": 3609,
+              "copies": 3609,
+              "recovered": 1177,
+              "fraction": 0.3261291216403436
+            },
+            "2": {
+              "pillars": 1234,
+              "copies": 2468,
+              "recovered": 887,
+              "fraction": 0.3594003241491086
+            }
+          }
+        }
+      }
+    },
+    "strict": {
+      "alignment": {
+        "passing_queries": 3626,
+        "ambiguous_queries": 130,
+        "unique_queries": 3496
+      },
+      "distinct_detected_genome_loci": 3381,
+      "strata": {
+        "0": {
+          "1": {
+            "pillars": 3521,
+            "copies": 3521,
+            "recovered": 720,
+            "recovery_probability": 0.20448736154501562,
+            "observed_copies_by_pillar": [
+              2801,
+              720
+            ],
+            "expected_by_independent_thinning": null,
+            "representative_chromosome_resample": {
+              "blocks": 11,
+              "interval": [
+                0.1862974761341424,
+                0.2197052092768476
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.20493488690884168,
+              "sspChr02": 0.1994893073731248,
+              "sspChr03": 0.19917440660474717,
+              "sspChr04": 0.20755905511811024,
+              "sspChr05": 0.20266990291262135,
+              "sspChr06": 0.20439764633013316,
+              "sspChr07": 0.207516864760681,
+              "sspChr08": 0.20379861320470305,
+              "sspChr09": 0.2066365007541478,
+              "sspChr10": 0.20748600058944885,
+              "sspChr11": 0.2050380785002929
+            }
+          },
+          "2": {
+            "pillars": 1322,
+            "copies": 2644,
+            "recovered": 383,
+            "recovery_probability": 0.14485627836611195,
+            "observed_copies_by_pillar": [
+              998,
+              265,
+              59
+            ],
+            "expected_by_independent_thinning": [
+              966.7399773071105,
+              327.52004538577916,
+              27.739977307110436
+            ],
+            "representative_chromosome_resample": {
+              "blocks": 6,
+              "interval": [
+                0.12513255567338283,
+                0.15725288831835688
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.13886113886113885,
+              "sspChr02": 0.1397139713971397,
+              "sspChr03": 0.15228174603174602,
+              "sspChr04": 0.1466606498194946,
+              "sspChr05": 0.13861386138613863,
+              "sspChr06": 0.13935185185185187,
+              "sspChr07": 0.15542521994134897,
+              "sspChr08": 0.14574187884108866,
+              "sspChr09": 0.1458863443596268,
+              "sspChr10": 0.1437962202136401,
+              "sspChr11": 0.1462917685411573
+            }
+          }
+        },
+        "0.978": {
+          "1": {
+            "pillars": 2717,
+            "copies": 2717,
+            "recovered": 555,
+            "recovery_probability": 0.20426941479573058,
+            "observed_copies_by_pillar": [
+              2162,
+              555
+            ],
+            "expected_by_independent_thinning": null,
+            "representative_chromosome_resample": {
+              "blocks": 11,
+              "interval": [
+                0.1856573757722512,
+                0.2197502500951253
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.20495495495495494,
+              "sspChr02": 0.198257984238905,
+              "sspChr03": 0.20053956834532374,
+              "sspChr04": 0.20754716981132076,
+              "sspChr05": 0.20398593200468934,
+              "sspChr06": 0.20496397117694154,
+              "sspChr07": 0.20481927710843373,
+              "sspChr08": 0.20233009708737865,
+              "sspChr09": 0.20758405003909305,
+              "sspChr10": 0.20761904761904762,
+              "sspChr11": 0.20376647834274952
+            }
+          },
+          "2": {
+            "pillars": 917,
+            "copies": 1834,
+            "recovered": 273,
+            "recovery_probability": 0.14885496183206107,
+            "observed_copies_by_pillar": [
+              686,
+              189,
+              42
+            ],
+            "expected_by_independent_thinning": [
+              664.3187022900764,
+              232.36259541984734,
+              20.318702290076335
+            ],
+            "representative_chromosome_resample": {
+              "blocks": 6,
+              "interval": [
+                0.1355511420059583,
+                0.16164772727272728
+              ]
+            },
+            "delete_every_pillar_touching_chromosome": {
+              "sspChr01": 0.1431818181818182,
+              "sspChr02": 0.14976228209191758,
+              "sspChr03": 0.15445402298850575,
+              "sspChr04": 0.1531413612565445,
+              "sspChr05": 0.14285714285714285,
+              "sspChr06": 0.14619492656875835,
+              "sspChr07": 0.15692934782608695,
+              "sspChr08": 0.14709595959595959,
+              "sspChr09": 0.14727272727272728,
+              "sspChr10": 0.14723203769140164,
+              "sspChr11": 0.14921171171171171
+            }
+          }
+        }
+      },
+      "correlated_detection": {
+        "p": 0.14485627836611195,
+        "correlation": 0.19088921813056678,
+        "leave_one_chromosome_out": {
+          "sspChr01": {
+            "training_pairs": 1001,
+            "heldout_pairs": 321,
+            "p": 0.13886113886113885,
+            "correlation": 0.18962927106110938,
+            "heldout_correlated_log_score_gain": 5.306373101200279
+          },
+          "sspChr02": {
+            "training_pairs": 909,
+            "heldout_pairs": 413,
+            "p": 0.1397139713971397,
+            "correlation": 0.17624906861066922,
+            "heldout_correlated_log_score_gain": 8.322954057311051
+          },
+          "sspChr03": {
+            "training_pairs": 1008,
+            "heldout_pairs": 314,
+            "p": 0.15228174603174605,
+            "correlation": 0.21229436800384244,
+            "heldout_correlated_log_score_gain": 1.130319033608032
+          },
+          "sspChr04": {
+            "training_pairs": 1108,
+            "heldout_pairs": 214,
+            "p": 0.1466606498194946,
+            "correlation": 0.17428466826668834,
+            "heldout_correlated_log_score_gain": 5.736357393290831
+          },
+          "sspChr05": {
+            "training_pairs": 1010,
+            "heldout_pairs": 312,
+            "p": 0.13861386138613863,
+            "correlation": 0.18735632183908044,
+            "heldout_correlated_log_score_gain": 5.523665315607076
+          },
+          "sspChr06": {
+            "training_pairs": 1080,
+            "heldout_pairs": 242,
+            "p": 0.13935185185185184,
+            "correlation": 0.1932218050286029,
+            "heldout_correlated_log_score_gain": 3.51650007513598
+          },
+          "sspChr07": {
+            "training_pairs": 1023,
+            "heldout_pairs": 299,
+            "p": 0.15542521994134897,
+            "correlation": 0.20320143256464016,
+            "heldout_correlated_log_score_gain": 2.4703967687119928
+          },
+          "sspChr08": {
+            "training_pairs": 1139,
+            "heldout_pairs": 183,
+            "p": 0.1457418788410887,
+            "correlation": 0.1819859086912913,
+            "heldout_correlated_log_score_gain": 4.215858093709329
+          },
+          "sspChr09": {
+            "training_pairs": 1179,
+            "heldout_pairs": 143,
+            "p": 0.1458863443596268,
+            "correlation": 0.18315974226923165,
+            "heldout_correlated_log_score_gain": 3.4623093156189384
+          },
+          "sspChr10": {
+            "training_pairs": 1217,
+            "heldout_pairs": 105,
+            "p": 0.14379622021364008,
+            "correlation": 0.19912256649300797,
+            "heldout_correlated_log_score_gain": 0.07644757554028558
+          },
+          "sspChr11": {
+            "training_pairs": 1227,
+            "heldout_pairs": 95,
+            "p": 0.1462917685411573,
+            "correlation": 0.19407795454092178,
+            "heldout_correlated_log_score_gain": 0.8091572419866253
+          }
+        },
+        "leaveout_gains_positive": 11
+      },
+      "genome_input_controls": {
+        "rice": {
+          "alignment": {
+            "passing_queries": 4877,
+            "ambiguous_queries": 350,
+            "unique_queries": 4527
+          },
+          "strata": {
+            "1": {
+              "pillars": 3752,
+              "copies": 3752,
+              "recovered": 860,
+              "fraction": 0.22921108742004265
+            },
+            "2": {
+              "pillars": 1091,
+              "copies": 2182,
+              "recovered": 496,
+              "fraction": 0.22731439046746105
+            }
+          }
+        },
+        "pharus": {
+          "alignment": {
+            "passing_queries": 4518,
+            "ambiguous_queries": 237,
+            "unique_queries": 4281
+          },
+          "strata": {
+            "1": {
+              "pillars": 3609,
+              "copies": 3609,
+              "recovered": 849,
+              "fraction": 0.23524522028262676
+            },
+            "2": {
+              "pillars": 1234,
+              "copies": 2468,
+              "recovered": 617,
+              "fraction": 0.25
+            }
+          }
+        }
+      }
+    }
+  }
+}

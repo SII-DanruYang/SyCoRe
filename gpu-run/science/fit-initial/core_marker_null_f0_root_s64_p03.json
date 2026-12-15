@@ -1,0 +1,40 @@
+{
+  "candidate": "null",
+  "panel": "grass",
+  "max_observed": null,
+  "edge": null,
+  "rate_regime": "core",
+  "seed": 731,
+  "fold": 0,
+  "states": 64,
+  "detected_tip_probabilities": {
+    "Puel_cili": 0.5843373493975904,
+    "Guad_oblo": 0.5180722891566265,
+    "Phar_lati": 0.9819277108433735,
+    "Stre_angu": 0.9939759036144579
+  },
+  "train_families": 13012,
+  "heldout_families": 3253,
+  "fitted_rates": [
+    [
+      0.0026762718968840384,
+      0.015575803001666699
+    ],
+    [
+      0.0034580346442609406,
+      0.01245502948912923
+    ]
+  ],
+  "root_mean": 22.496794570105173,
+  "root_fitted": true,
+  "root_geometric_p": 0.03,
+  "start_retention": null,
+  "retention": null,
+  "training_log_likelihood": -735976.9121461462,
+  "heldout_log_likelihood": -185789.53238315208,
+  "excluded_probability": 0.0827669964302105,
+  "function_evaluations": 168,
+  "optimizer_iterations": 23,
+  "reference_max_abs_error": 0.0,
+  "wall_s": 67.983769
+}

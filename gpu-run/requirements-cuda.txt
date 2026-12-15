@@ -1,0 +1,5 @@
+cupy-cuda12x==13.6.0
+fastrlock==0.8.3
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+nvidia-cublas-cu12==12.8.4.1

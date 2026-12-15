@@ -1,0 +1,354 @@
+{
+  "source_sha256": "85fe0c913af2212681320c5411d387899d9f61ced4da3e5c0e17b24604f4e0c4",
+  "pillars": 4843,
+  "model": "smoothed cross-species copy-count cells, 4 prior pseudo-observations",
+  "holdout": "one anchored physical chromosome out of all fit rows; pair anchors use lower ID",
+  "spicata_heldout_rice": {
+    "anchored_pillars": 4843,
+    "duplicates": 1322,
+    "brier": 0.11851267817385275,
+    "baseline_brier": 0.19976504835573597,
+    "chromosomes": [
+      {
+        "chromosome": 1,
+        "pillars": 923,
+        "retained": 284,
+        "training_pillars": 3920,
+        "baseline_probability": 0.2649158592554819,
+        "brier": 0.11662805543158779,
+        "baseline_brier": 0.21484757602015836
+      },
+      {
+        "chromosome": 2,
+        "pillars": 758,
+        "retained": 331,
+        "training_pillars": 4085,
+        "baseline_probability": 0.24272082211891363,
+        "brier": 0.14710831468464988,
+        "baseline_brier": 0.28360840508543633
+      },
+      {
+        "chromosome": 3,
+        "pillars": 881,
+        "retained": 242,
+        "training_pillars": 3961,
+        "baseline_probability": 0.2727731516527883,
+        "brier": 0.10749513867052281,
+        "baseline_brier": 0.19923810327286803
+      },
+      {
+        "chromosome": 4,
+        "pillars": 383,
+        "retained": 54,
+        "training_pillars": 4303,
+        "baseline_probability": 0.2678281068524971,
+        "brier": 0.08252000833233024,
+        "baseline_brier": 0.13720073153019346
+      },
+      {
+        "chromosome": 5,
+        "pillars": 223,
+        "retained": 33,
+        "training_pillars": 4343,
+        "baseline_probability": 0.2529344073647871,
+        "brier": 0.08760021232979276,
+        "baseline_brier": 0.13709836650935295
+      },
+      {
+        "chromosome": 6,
+        "pillars": 330,
+        "retained": 57,
+        "training_pillars": 4338,
+        "baseline_probability": 0.25990783410138246,
+        "brier": 0.12335637165339045,
+        "baseline_brier": 0.15049301226497597
+      },
+      {
+        "chromosome": 7,
+        "pillars": 256,
+        "retained": 25,
+        "training_pillars": 4468,
+        "baseline_probability": 0.2713646532438479,
+        "brier": 0.07527901232506604,
+        "baseline_brier": 0.11829411619346475
+      },
+      {
+        "chromosome": 8,
+        "pillars": 348,
+        "retained": 123,
+        "training_pillars": 4476,
+        "baseline_probability": 0.2652970075926753,
+        "brier": 0.13711145751294498,
+        "baseline_brier": 0.23629323824970236
+      },
+      {
+        "chromosome": 9,
+        "pillars": 215,
+        "retained": 33,
+        "training_pillars": 4513,
+        "baseline_probability": 0.26733111849390917,
+        "brier": 0.10916899399498697,
+        "baseline_brier": 0.1428898626333533
+      },
+      {
+        "chromosome": 10,
+        "pillars": 168,
+        "retained": 35,
+        "training_pillars": 4601,
+        "baseline_probability": 0.26917227894851187,
+        "brier": 0.12773376730748254,
+        "baseline_brier": 0.16863193285912223
+      },
+      {
+        "chromosome": 11,
+        "pillars": 211,
+        "retained": 78,
+        "training_pillars": 4631,
+        "baseline_probability": 0.2687243686596158,
+        "brier": 0.174571831019069,
+        "baseline_brier": 0.24320330047785954
+      },
+      {
+        "chromosome": 12,
+        "pillars": 147,
+        "retained": 27,
+        "training_pillars": 4547,
+        "baseline_probability": 0.2640140690261596,
+        "brier": 0.13264486404862894,
+        "baseline_brier": 0.15639213798107887
+      }
+    ]
+  },
+  "pharus_heldout_rice": {
+    "anchored_pillars": 4843,
+    "duplicates": 1234,
+    "brier": 0.09836705698297417,
+    "baseline_brier": 0.19141791198804603,
+    "chromosomes": [
+      {
+        "chromosome": 1,
+        "pillars": 923,
+        "retained": 254,
+        "training_pillars": 3920,
+        "baseline_probability": 0.2501274859765426,
+        "brier": 0.10432916819531297,
+        "baseline_brier": 0.20008839317801635
+      },
+      {
+        "chromosome": 2,
+        "pillars": 758,
+        "retained": 331,
+        "training_pillars": 4085,
+        "baseline_probability": 0.22118913628578418,
+        "brier": 0.12958336454455202,
+        "baseline_brier": 0.29242435931271255
+      },
+      {
+        "chromosome": 3,
+        "pillars": 881,
+        "retained": 245,
+        "training_pillars": 3961,
+        "baseline_probability": 0.2495584153419127,
+        "brier": 0.09107881575307329,
+        "baseline_brier": 0.20157154396474616
+      },
+      {
+        "chromosome": 4,
+        "pillars": 383,
+        "retained": 47,
+        "training_pillars": 4303,
+        "baseline_probability": 0.24692218350754935,
+        "brier": 0.07244991157878491,
+        "baseline_brier": 0.12308365805093054
+      },
+      {
+        "chromosome": 5,
+        "pillars": 223,
+        "retained": 31,
+        "training_pillars": 4343,
+        "baseline_probability": 0.23291139240506328,
+        "brier": 0.08416339044900217,
+        "baseline_brier": 0.1285055358640209
+      },
+      {
+        "chromosome": 6,
+        "pillars": 330,
+        "retained": 34,
+        "training_pillars": 4338,
+        "baseline_probability": 0.2447004608294931,
+        "brier": 0.07094823198198946,
+        "baseline_brier": 0.11248549329863437
+      },
+      {
+        "chromosome": 7,
+        "pillars": 256,
+        "retained": 22,
+        "training_pillars": 4468,
+        "baseline_probability": 0.24988814317673377,
+        "brier": 0.06218819780070194,
+        "baseline_brier": 0.10543205949181465
+      },
+      {
+        "chromosome": 8,
+        "pillars": 348,
+        "retained": 109,
+        "training_pillars": 4476,
+        "baseline_probability": 0.248995087092452,
+        "brier": 0.1050186327228564,
+        "baseline_brier": 0.21923726320607856
+      },
+      {
+        "chromosome": 9,
+        "pillars": 215,
+        "retained": 18,
+        "training_pillars": 4513,
+        "baseline_probability": 0.2504983388704319,
+        "brier": 0.07293752356871125,
+        "baseline_brier": 0.10452644010551762
+      },
+      {
+        "chromosome": 10,
+        "pillars": 168,
+        "retained": 27,
+        "training_pillars": 4601,
+        "baseline_probability": 0.25048881164457965,
+        "brier": 0.103137540751848,
+        "baseline_brier": 0.14294466958764168
+      },
+      {
+        "chromosome": 11,
+        "pillars": 211,
+        "retained": 89,
+        "training_pillars": 4631,
+        "baseline_probability": 0.24735592488668248,
+        "brier": 0.1304041925438589,
+        "baseline_brier": 0.2743159742882547
+      },
+      {
+        "chromosome": 12,
+        "pillars": 147,
+        "retained": 27,
+        "training_pillars": 4547,
+        "baseline_probability": 0.24203121565179161,
+        "brier": 0.12728515032185073,
+        "baseline_brier": 0.15334315257983816
+      }
+    ]
+  },
+  "spicata_heldout_pharus": {
+    "anchored_pillars": 4843,
+    "duplicates": 1322,
+    "brier": 0.11831833485776432,
+    "baseline_brier": 0.20036882395411595,
+    "chromosomes": [
+      {
+        "chromosome": 1,
+        "pillars": 765,
+        "retained": 261,
+        "training_pillars": 4078,
+        "baseline_probability": 0.26029411764705884,
+        "brier": 0.12152249558812439,
+        "baseline_brier": 0.2313170415224914
+      },
+      {
+        "chromosome": 2,
+        "pillars": 789,
+        "retained": 346,
+        "training_pillars": 4054,
+        "baseline_probability": 0.2408777120315582,
+        "brier": 0.15282879432268764,
+        "baseline_brier": 0.28528775437683046
+      },
+      {
+        "chromosome": 3,
+        "pillars": 855,
+        "retained": 225,
+        "training_pillars": 3938,
+        "baseline_probability": 0.26979695431472084,
+        "brier": 0.10856274328499055,
+        "baseline_brier": 0.19394989428659387
+      },
+      {
+        "chromosome": 4,
+        "pillars": 382,
+        "retained": 57,
+        "training_pillars": 4291,
+        "baseline_probability": 0.26741206615420454,
+        "brier": 0.0774509607723573,
+        "baseline_brier": 0.14092027191653786
+      },
+      {
+        "chromosome": 5,
+        "pillars": 296,
+        "retained": 78,
+        "training_pillars": 4334,
+        "baseline_probability": 0.25023062730627305,
+        "brier": 0.12297777256722439,
+        "baseline_brier": 0.19425057677527133
+      },
+      {
+        "chromosome": 6,
+        "pillars": 309,
+        "retained": 44,
+        "training_pillars": 4317,
+        "baseline_probability": 0.2593192868719611,
+        "brier": 0.11506663855386087,
+        "baseline_brier": 0.1357898671562984
+      },
+      {
+        "chromosome": 7,
+        "pillars": 387,
+        "retained": 34,
+        "training_pillars": 4287,
+        "baseline_probability": 0.2744229424108184,
+        "brier": 0.06273926891345097,
+        "baseline_brier": 0.1149442301742908
+      },
+      {
+        "chromosome": 8,
+        "pillars": 336,
+        "retained": 120,
+        "training_pillars": 4473,
+        "baseline_probability": 0.26391061452513964,
+        "brier": 0.13621288620123911,
+        "baseline_brier": 0.23828408779822283
+      },
+      {
+        "chromosome": 9,
+        "pillars": 219,
+        "retained": 31,
+        "training_pillars": 4506,
+        "baseline_probability": 0.26730257320319434,
+        "brier": 0.10602180430226077,
+        "baseline_brier": 0.13732847596708533
+      },
+      {
+        "chromosome": 10,
+        "pillars": 146,
+        "retained": 20,
+        "training_pillars": 4586,
+        "baseline_probability": 0.2680906713164778,
+        "brier": 0.10358098102775332,
+        "baseline_brier": 0.1354094104259669
+      },
+      {
+        "chromosome": 11,
+        "pillars": 213,
+        "retained": 82,
+        "training_pillars": 4630,
+        "baseline_probability": 0.26791882556131263,
+        "brier": 0.17777186483422183,
+        "baseline_brier": 0.25047210557815647
+      },
+      {
+        "chromosome": 12,
+        "pillars": 146,
+        "retained": 24,
+        "training_pillars": 4547,
+        "baseline_probability": 0.2631347548911849,
+        "brier": 0.12910966396458726,
+        "baseline_brier": 0.14711340447289822
+      }
+    ]
+  }
+}

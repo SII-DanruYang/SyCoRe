@@ -1,0 +1,40 @@
+{
+  "candidate": "core",
+  "panel": "grass",
+  "max_observed": null,
+  "edge": "MRCA(Arun_dona,Boni_ampl,Brac_dist,Dant_cali,Erag_tef,Eria_aris,Guad_angu,Hako_macr,Leer_perr,Orop_thom,Oryz_sati,Phyl_edul,Sacc_hybr,Sart_ango,Schi_barb,Seta_ital,Sorg_bico,Spha_mala,Stip_unip,Thin_elon)",
+  "rate_regime": "core",
+  "seed": 731,
+  "fold": 0,
+  "states": 64,
+  "detected_tip_probabilities": {
+    "Puel_cili": 0.5843373493975904,
+    "Guad_oblo": 0.5180722891566265,
+    "Phar_lati": 0.9819277108433735,
+    "Stre_angu": 0.9939759036144579
+  },
+  "train_families": 13012,
+  "heldout_families": 3253,
+  "fitted_rates": [
+    [
+      0.0026619992549794616,
+      0.015559738714256345
+    ],
+    [
+      0.003330207793032198,
+      0.013000730287714002
+    ]
+  ],
+  "root_mean": 22.496794570105173,
+  "root_fitted": true,
+  "root_geometric_p": 0.03,
+  "start_retention": null,
+  "retention": 0.08277678090301238,
+  "training_log_likelihood": -735885.2965662044,
+  "heldout_log_likelihood": -185759.2514760791,
+  "excluded_probability": 0.0827091523736281,
+  "function_evaluations": 224,
+  "optimizer_iterations": 24,
+  "reference_max_abs_error": 0.0,
+  "wall_s": 124.734373625
+}

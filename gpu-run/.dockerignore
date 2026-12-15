@@ -1,0 +1,5 @@
+data/*
+!data/MANIFEST.tsv
+!data/41467_2026_76979_MOESM4_ESM.xlsx
+out/
+__pycache__/

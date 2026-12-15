@@ -1,0 +1,122 @@
+{
+  "source_commit": "3a272de6b6fc23383d9826aeba308d98a44d88b9",
+  "quick": [
+    {
+      "metric": "root_quick_refits",
+      "expected": 2
+    },
+    {
+      "metric": "root_quick_heldout_families",
+      "expected": 3253
+    },
+    {
+      "metric": "root_quick_rho_minus_core_nats",
+      "expected": 5.430516138294479,
+      "atol": 0.05
+    },
+    {
+      "metric": "pairs_grid_scores",
+      "expected": 819
+    },
+    {
+      "metric": "pairs_fp64_parity",
+      "expected": true
+    },
+    {
+      "metric": "conditional3_grid_scores",
+      "expected": 2106
+    },
+    {
+      "metric": "conditional3_fp64_parity",
+      "expected": true
+    }
+  ],
+  "full": [
+    {
+      "metric": "root_refits",
+      "expected": 80
+    },
+    {
+      "metric": "root_heldout_scores",
+      "expected": 260240
+    },
+    {
+      "metric": "root_each_fit_within_0_05_nats",
+      "expected": true
+    },
+    {
+      "metric": "root_ten_state_contrasts_lower",
+      "expected": 10
+    },
+    {
+      "metric": "pairs_grid_scores",
+      "expected": 40608
+    },
+    {
+      "metric": "pairs_fp64_parity",
+      "expected": true
+    },
+    {
+      "metric": "conditional3_grid_scores",
+      "expected": 233496
+    },
+    {
+      "metric": "conditional3_fp64_parity",
+      "expected": true
+    },
+    {
+      "metric": "legume_families",
+      "expected": 8324
+    },
+    {
+      "metric": "legume_tips",
+      "expected": 35
+    },
+    {
+      "metric": "legume_ranks",
+      "expected": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "metric": "legume_reference_positive_folds",
+      "expected": 5
+    },
+    {
+      "metric": "brassica_rank_three_cases",
+      "expected": 20
+    },
+    {
+      "metric": "brassica_case_count",
+      "expected": 20
+    },
+    {
+      "metric": "archival_baseline_verified",
+      "expected": true
+    },
+    {
+      "metric": "root_pool_64_03",
+      "expected": 28.138429061771603,
+      "atol": 0.05
+    },
+    {
+      "metric": "root_pool_64_01",
+      "expected": 16.873163787211524,
+      "atol": 0.05
+    },
+    {
+      "metric": "root_pool_96_03",
+      "expected": -5.111108580313157,
+      "atol": 0.05
+    },
+    {
+      "metric": "root_pool_96_01",
+      "expected": -7.44164637682843,
+      "atol": 0.05
+    }
+  ]
+}
