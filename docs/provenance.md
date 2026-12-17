@@ -1,20 +1,29 @@
 # Provenance and interpretation
 
-This private review build selects the whole-genome duplication analysis from
-BioGPU-r30c-clean-source.zip (source identifier 90f121d). Archive SHA-256:
+This SyCoRe review build selects the whole-genome duplication analysis from
+the clean source snapshot identified upstream as `90f121d`. Source snapshot
+SHA-256:
 
 ```
 73e73b85460c89d3ed56f7ba3fbd6518b8d9f5ed8f9754432d87db9b3d5831d8
 ```
 
 Unrelated spatial-expression pilots, editorial drafts and redundant outputs
-are omitted. The upstream R13 replay archive remains intact because the runner extracts
-its code and fixtures. Its historical filename `biogpu-r13-repro.zip` is
-preserved because it is covered by the input manifest and checksum. The input manifest retains byte sizes,
-hashes and modes. Internal storage paths and Drive identifiers were removed
-from the outer manifest. This changes its digest. No numerical tolerances or
-scientific kernels were changed. Source identifiers inside receipts refer to
-upstream snapshots. Record the current Git revision separately.
+are omitted. The R13 replay archive is distributed under the neutral filename
+`SyCoRe.zip`; its byte size and SHA-256 are recorded in
+[`gpu-run/data/MANIFEST.tsv`](../gpu-run/data/MANIFEST.tsv). The archive
+contents are an upstream reproducibility input and are not a separate
+project identity. The restore script checks both the exact byte count and
+SHA-256 before making the archive available. The currently checked-in split
+fragments must pass those checks before either run mode can be considered
+reproducible; a failed check means the archive payload must be restored from
+the original source, not regenerated or silently accepted.
+
+The input manifest retains byte sizes, hashes and modes. Internal storage
+paths and Drive identifiers are excluded. No numerical tolerances or
+scientific kernels are changed by this packaging cleanup. Source identifiers
+inside receipts refer to upstream snapshots. Record the current Git revision
+separately.
 
 The CPU receipt was obtained on Linux, Python 3.12, NumPy 2.0.2, SciPy 1.13.1
 and Biopython 1.85. The full protocol includes both fresh fits and replay of
