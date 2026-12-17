@@ -1,4 +1,4 @@
-# BioGPU R13 runnable package
+# SyCoRe R13 runnable package
 
 Run from the ZIP root or the repository's gpu-run directory.
 
