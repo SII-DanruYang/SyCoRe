@@ -4,7 +4,7 @@
 
 SyCoRe (Synteny-informed Correlated Recovery) is a research software framework for calibrating correlated gene-copy recovery from independent syntenic evidence and evaluating candidate whole-genome duplication events from gene-family copy-number data on a fixed, dated species tree. It brings together a branch-wise likelihood-scanning method, computational benchmarks, FP64 CPU/GPU scoring checks, and a reproducible validation runner.
 
-Its central computational idea is to avoid recomputing the likelihood over the entire species tree for every candidate WGD placement. BioGPU reuses likelihood information from the subtree below a candidate branch and the remainder of the tree, allowing alternative branch transitions to be evaluated through local likelihood updates.
+Its central computational idea is to avoid recomputing the likelihood over the entire species tree for every candidate WGD placement. SyCoRe reuses likelihood information from the subtree below a candidate branch and the remainder of the tree, allowing alternative branch transitions to be evaluated through local likelihood updates.
 
 This repository contains both the research implementation and a packaged validation workflow. It is intended for method development, numerical verification, and comparative-genomics analyses—not as a general-purpose phylogenetic inference package or an automatic genome-annotation pipeline.
 
