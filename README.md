@@ -1,14 +1,14 @@
-# BioGPU
+# SyCoRe
 
-**Likelihood-based analysis of whole-genome duplication (WGD) events, with reusable phylogenetic messages and CPU/GPU numerical validation.**
+**Synteny-informed modelling of correlated gene-copy recovery for whole-genome duplication (WGD) inference, with reusable phylogenetic messages and CPU/GPU numerical validation.**
 
-BioGPU is a research software repository for evaluating candidate whole-genome duplication events from gene-family copy-number data on a fixed, dated species tree. It brings together a branch-wise likelihood-scanning method, computational benchmarks, FP64 CPU/GPU scoring checks, and a reproducible validation runner.
+SyCoRe (Synteny-informed Correlated Recovery) is a research software framework for calibrating correlated gene-copy recovery from independent syntenic evidence and evaluating candidate whole-genome duplication events from gene-family copy-number data on a fixed, dated species tree. It brings together a branch-wise likelihood-scanning method, computational benchmarks, FP64 CPU/GPU scoring checks, and a reproducible validation runner.
 
-The central computational idea is to avoid recomputing the likelihood over the entire species tree for every candidate WGD placement. BioGPU reuses likelihood information from the subtree below a candidate branch and the remainder of the tree, allowing alternative branch transitions to be evaluated through local likelihood updates.
+Its central computational idea is to avoid recomputing the likelihood over the entire species tree for every candidate WGD placement. BioGPU reuses likelihood information from the subtree below a candidate branch and the remainder of the tree, allowing alternative branch transitions to be evaluated through local likelihood updates.
 
 This repository contains both the research implementation and a packaged validation workflow. It is intended for method development, numerical verification, and comparative-genomics analyses—not as a general-purpose phylogenetic inference package or an automatic genome-annotation pipeline.
 
-## What BioGPU provides
+## What SyCoRe provides
 
 - **WGD branch scanning** — evaluates a candidate duplication event on eligible internal branches of a supplied species tree, over a user-defined grid of duplicate-retention probabilities.
 - **Likelihood-based comparison** — compares each event model with a no-event background model using gene-family copy-number observations.
@@ -31,7 +31,7 @@ The optimized branch scan is checked against cached-path updates and full-tree p
 
 ## Computational design
 
-BioGPU contains CPU and GPU components, but not every stage is GPU-accelerated.
+SyCoRe contains CPU and GPU components, but not every stage is GPU-accelerated.
 
 - **CPU research workflow:** the branch-scanning implementation in `benchmarks/wgd_scan/` uses NumPy/SciPy-based likelihood calculations and includes synthetic and empirical benchmarks.
 - **GPU-qualified scoring workflow:** selected FP64 pairwise and conditional-three-event scoring workloads in `gpu-run/science/` have CUDA execution paths and are checked against CPU reference scores.
