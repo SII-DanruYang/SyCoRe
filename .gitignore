@@ -7,4 +7,4 @@ build/
 dist/
 .DS_Store
 .ipynb_checkpoints/
-/gpu-run/data/biogpu-r13-repro.zip
+/gpu-run/data/SyCoRe.zip
