@@ -202,7 +202,7 @@ def main():
     cuda = os.environ.get("SYCORE_CUDA") == "1"
     work = Path(mkdtemp(prefix=f"{mode}-", dir=out))
     release = work / "release"
-    with zipfile.ZipFile(data / "biogpu-r13-repro.zip") as archive:
+    with zipfile.ZipFile(data / "SyCoRe.zip") as archive:
         archive.extractall(release)
     metrics = score_fp64(mode, data, work, cuda)
     metrics.update(fit_root(mode, release, work))
