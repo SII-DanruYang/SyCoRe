@@ -1,4 +1,4 @@
-"""FP64 BioGPU sharded two-event and sigma-conditioned three-event runs."""
+"""FP64 SyCoRe sharded two-event and sigma-conditioned three-event runs."""
 
 import argparse
 from collections import Counter
@@ -98,7 +98,7 @@ def run(args):
             configs = [None] * world
             group.all_gather_object(configs, config)
             if any(c != config for c in configs):
-                raise ValueError("Mismatched BioGPU mode, inputs, destination, repeats or backend across ranks")
+                raise ValueError("Mismatched SyCoRe mode, inputs, destination, repeats or backend across ranks")
         args.out.mkdir(parents=True, exist_ok=True)
         path = shard_path(args.out, rank)
         if path.exists():

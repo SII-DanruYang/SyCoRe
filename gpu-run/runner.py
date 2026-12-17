@@ -89,7 +89,7 @@ def main():
     try:
         receipt["manifest_sha256"] = checked_inputs(mode, Path(data_arg))
         experiment = Path(__file__).with_name("experiment.py")
-        cuda = os.environ.get("BIOGPU_CUDA") == "1"
+        cuda = os.environ.get("SYCORE_CUDA") == "1"
         receipt["requested_compute_device"] = "cuda" if cuda else "cpu"
         env = experiment_env(experiment.parent, out, cuda=cuda)
         result = out / "results.json"
@@ -107,7 +107,7 @@ def main():
         comparison = compare(mode, payload)
         receipt["checks"] = comparison["checks"]
         if comparison["status"] != "PASS":
-            raise ValueError("BioGPU base comparison did not pass")
+            raise ValueError("SyCoRe base comparison did not pass")
         remaining = max(0.001, 900 - (time.monotonic() - start)) if mode == "quick" else None
         holdout_check = {"metric": "R22 physical-chromosome holdout", "status": "FAIL",
                          "brier_atol": 1e-14}

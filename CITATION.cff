@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: >-
+  If you use SyCoRe in your research, please cite this software and the
+  associated research article when available.
+type: software
+title: "SyCoRe: Synteny-informed Correlated Recovery"
+authors:
+  - family-names: Yang
+    given-names: Danru
+  - family-names: Feng
+    given-names: Kairui
+repository-code: "https://github.com/SII-DanruYang/SyCoRe"
+abstract: >-
+  Research software for synteny-informed modelling of correlated gene-copy
+  recovery and whole-genome duplication inference, including branch-wise
+  likelihood scanning, reusable phylogenetic messages, and selected
+  CPU/GPU numerical validation workflows.

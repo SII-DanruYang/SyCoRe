@@ -8,8 +8,9 @@ BioGPU-r30c-clean-source.zip (source identifier 90f121d). Archive SHA-256:
 ```
 
 Unrelated spatial-expression pilots, editorial drafts and redundant outputs
-are omitted. The upstream R13 replay archive remains intact because the
-runner extracts its code and fixtures. The input manifest retains byte sizes,
+are omitted. The upstream R13 replay archive remains intact because the runner extracts
+its code and fixtures. Its historical filename `biogpu-r13-repro.zip` is
+preserved because it is covered by the input manifest and checksum. The input manifest retains byte sizes,
 hashes and modes. Internal storage paths and Drive identifiers were removed
 from the outer manifest. This changes its digest. No numerical tolerances or
 scientific kernels were changed. Source identifiers inside receipts refer to

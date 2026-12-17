@@ -1,4 +1,4 @@
-"""Run the R13 fits and the BioGPU matched FP64 qualification."""
+"""Run the R13 fits and the SyCoRe matched FP64 qualification."""
 from concurrent.futures import ThreadPoolExecutor
 import gzip
 import json
@@ -62,9 +62,9 @@ def fit_root(mode, release, work):
                 "root_quick_refits": len(fits),
                 "root_quick_heldout_families": fits[0]["heldout_families"]}
 
-    workers = int(os.environ.get("BIOGPU_FIT_WORKERS", "8"))
+    workers = int(os.environ.get("SYCORE_FIT_WORKERS", "8"))
     if workers < 1:
-        raise ValueError("BIOGPU_FIT_WORKERS must be a positive integer")
+        raise ValueError("SYCORE_FIT_WORKERS must be a positive integer")
     invoke(scripts / "run_root_factorial.py", *common, "--workers", workers)
 
     # R13's native batch excludes the 16 archived S64/.03 fits. Execute their
@@ -199,7 +199,7 @@ def score_lineages(data, release, work):
 
 def main():
     mode, data, out = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3])
-    cuda = os.environ.get("BIOGPU_CUDA") == "1"
+    cuda = os.environ.get("SYCORE_CUDA") == "1"
     work = Path(mkdtemp(prefix=f"{mode}-", dir=out))
     release = work / "release"
     with zipfile.ZipFile(data / "biogpu-r13-repro.zip") as archive:

@@ -96,3 +96,9 @@ Consequently, a high-scoring branch is evidence of relative support **under thes
 ## Data and licensing
 
 The repository includes third-party datasets and a nested reproducibility archive with their own provenance and reuse conditions. These terms are not interchangeable with a software license. **No repository-wide software license is declared in this snapshot.** Before redistributing the repository, its bundled archive, or any individual dataset, review [the provenance notes](docs/provenance.md) and the source-specific terms documented in [the execution guide](gpu-run/README.md).
+
+## Citing SyCoRe
+
+Please cite the software using the metadata in [`CITATION.cff`](CITATION.cff).
+GitHub can use this file to display the repository's citation information.
+For a manuscript-specific citation, cite the corresponding paper separately.

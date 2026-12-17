@@ -40,13 +40,13 @@ else
   echo "NVIDIA GPU unavailable. Running CPU fallback."
 fi
 
-export BIOGPU_CUDA="$cuda"
+export SYCORE_CUDA="$cuda"
 export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 if [[ -z ${GPU_RUN_PYTHON:-} && ${PIP_NO_INDEX:-0} != 1 && ${PIP_NO_INDEX:-0} != true ]] && command -v docker >/dev/null && docker info >/dev/null 2>&1; then
-  image=$(docker build --quiet --build-arg "BIOGPU_CUDA=$cuda" "$root")
+  image=$(docker build --quiet --build-arg "SYCORE_CUDA=$cuda" "$root")
   exec docker run --rm "$@" --network none --user "$(id -u):$(id -g)" \
-    -e "BIOGPU_CUDA=$cuda" -e CUDA_VISIBLE_DEVICES=0 -e "BIOGPU_FIT_WORKERS=${BIOGPU_FIT_WORKERS:-8}" \
+    -e "SYCORE_CUDA=$cuda" -e CUDA_VISIBLE_DEVICES=0 -e "SYCORE_FIT_WORKERS=${SYCORE_FIT_WORKERS:-8}" \
     --mount "type=bind,source=$data,target=/inputs,readonly" \
     --mount "type=bind,source=$out,target=/outputs" \
     "$image" "$mode" /inputs /outputs
@@ -55,7 +55,7 @@ fi
 # Native execution uses the same pinned wheel sets without nested Docker.
 python=${GPU_RUN_PYTHON:-python3}
 "$python" -c 'import sys; sys.exit(0 if (3, 9) <= sys.version_info[:2] <= (3, 12) else 1)' || {
-  echo "BioGPU requires Python 3.9 through 3.12; select a supported runtime in GPU_RUN_PYTHON." >&2
+  echo "SyCoRe requires Python 3.9 through 3.12; select a supported runtime in GPU_RUN_PYTHON." >&2
   exit 2
 }
 if [[ -z ${GPU_RUN_PYTHON:-} ]]; then
