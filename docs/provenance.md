@@ -1,21 +1,20 @@
 # Provenance and interpretation
 
-This SyCoRe review build selects the whole-genome duplication analysis from
-the clean source snapshot identified upstream as `90f121d`. Source snapshot
-SHA-256:
+This SyCoRe release snapshot selects the whole-genome duplication analysis
+from the verified upstream source snapshot identified by source ID `90f121d`.
+The source snapshot SHA-256 is:
 
 ```
 73e73b85460c89d3ed56f7ba3fbd6518b8d9f5ed8f9754432d87db9b3d5831d8
 ```
 
-The frozen R13 replay archive is distributed in the original R31 source ZIP
-(the upstream file is named `R31_09-BioGPU_v2_20261210.zip`). The nested
-archive is retained byte-for-byte and restored locally as `SyCoRe.zip`.
-The restore script verifies the outer source ZIP and the nested archive
-against fixed SHA-256 digests and byte counts before use. The manifest records
-the nested archive under its current neutral filename. The original upstream
-member name is retained in the extraction command solely to identify the
-exact archived member; it does not define the current project's identity.
+The frozen replay input is restored locally under the project filename
+`SyCoRe.zip`. It is recovered from the original source distribution using
+the distribution's immutable SHA-256 and then identified by the nested
+archive's own SHA-256 and byte count. The extraction process deliberately
+uses content identity rather than an upstream member filename, so historical
+packaging labels do not leak into the current software interface. The
+manifest records the restored archive under its current project filename.
 
 Unrelated spatial-expression pilots, editorial drafts and redundant outputs
 are omitted. The input manifest retains byte sizes, hashes and modes.
