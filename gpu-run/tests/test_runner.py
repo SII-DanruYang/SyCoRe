@@ -32,7 +32,7 @@ class RunnerTests(unittest.TestCase):
     def test_alternate_directory_cannot_replace_frozen_manifest(self):
         with TemporaryDirectory() as base:
             data = Path(base)
-            name = "biogpu-r13-repro.zip"
+            name = "SyCoRe.zip"
             target = data / name
             shutil.copyfile(ROOT / "data" / name, target)
             self.assertEqual(len(checked_inputs("quick", data)), 64)
