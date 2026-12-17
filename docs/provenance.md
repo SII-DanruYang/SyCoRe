@@ -8,22 +8,21 @@ SHA-256:
 73e73b85460c89d3ed56f7ba3fbd6518b8d9f5ed8f9754432d87db9b3d5831d8
 ```
 
-Unrelated spatial-expression pilots, editorial drafts and redundant outputs
-are omitted. The R13 replay archive is distributed under the neutral filename
-`SyCoRe.zip`; its byte size and SHA-256 are recorded in
-[`gpu-run/data/MANIFEST.tsv`](../gpu-run/data/MANIFEST.tsv). The archive
-contents are an upstream reproducibility input and are not a separate
-project identity. The restore script checks both the exact byte count and
-SHA-256 before making the archive available. The currently checked-in split
-fragments must pass those checks before either run mode can be considered
-reproducible; a failed check means the archive payload must be restored from
-the original source, not regenerated or silently accepted.
+The frozen R13 replay archive is distributed in the original R31 source ZIP
+(the upstream file is named `R31_09-BioGPU_v2_20261210.zip`). The nested
+archive is retained byte-for-byte and restored locally as `SyCoRe.zip`.
+The restore script verifies the outer source ZIP and the nested archive
+against fixed SHA-256 digests and byte counts before use. The manifest records
+the nested archive under its current neutral filename. The original upstream
+member name is retained in the extraction command solely to identify the
+exact archived member; it does not define the current project's identity.
 
-The input manifest retains byte sizes, hashes and modes. Internal storage
-paths and Drive identifiers are excluded. No numerical tolerances or
-scientific kernels are changed by this packaging cleanup. Source identifiers
-inside receipts refer to upstream snapshots. Record the current Git revision
-separately.
+Unrelated spatial-expression pilots, editorial drafts and redundant outputs
+are omitted. The input manifest retains byte sizes, hashes and modes.
+Internal storage paths and Drive identifiers are excluded from the manifest.
+No numerical tolerances or scientific kernels are changed by this packaging
+cleanup. Source identifiers inside receipts refer to upstream snapshots.
+Record the current Git revision separately.
 
 The CPU receipt was obtained on Linux, Python 3.12, NumPy 2.0.2, SciPy 1.13.1
 and Biopython 1.85. The full protocol includes both fresh fits and replay of
